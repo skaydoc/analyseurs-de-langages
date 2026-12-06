@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+*.pem
+*.p12
+*.pfx
+*.key
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.venv/
+__pycache__/
+*.pyc
+parser.out
